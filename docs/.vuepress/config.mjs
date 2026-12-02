@@ -18,6 +18,7 @@ export default defineUserConfig({
     navbar: [
       { text: '首页', link: '/' },
       { text: '文章', link: '/posts.html' },
+      { text: '数独', link: '/sudoku.html' },
       { text: '关于', link: '/about.html' }
     ],
     sidebar: [
@@ -55,6 +56,10 @@ export default defineUserConfig({
           '/posts/linux_disk_part.html',
           '/posts/ubuntu-vm-no-network.html'
         ]
+      },
+      {
+        text: '小游戏',
+        children: ['/sudoku.html']
       }
     ],
     contributors: false,

@@ -24,6 +24,10 @@ title: 文章列表
 - [无人船入级路径分析：CCS《智能船舶规范2026》与《自主货物运输船舶指南》解读](./_posts/usv-classification-rules.md)
 - [《船用软件安全及可靠性评估指南》GD008-2025 解读：船用软件如何过关](./_posts/ship-software-guideline.md)
 
+## 小游戏
+
+- [数独挑战：24 关递进难度，每关 3 条命](./sudoku.md)
+
 ## 研发实战
 
 - [使用 AI Agent 创建个人博客：完整指南](./_posts/ai-blog-creator.md)
